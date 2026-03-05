@@ -1,0 +1,5 @@
+{
+  "name": "Caro Online & AI",
+  "description": "A real-time multiplayer Caro (Gomoku) game with room creation and an AI opponent.",
+  "requestFramePermissions": []
+}
